@@ -1,0 +1,84 @@
+{
+  "overall": {
+    "total_readable_files": 25682,
+    "failed_files": 0,
+    "stats": {
+      "readable_files": 25682,
+      "average_seconds": 13.569,
+      "minimum_seconds": 7.5696,
+      "maximum_seconds": 15.0001,
+      "total_seconds": 348478.6126,
+      "total_hours": 96.7996,
+      "average_formatted": "0m 13.57s",
+      "minimum_formatted": "0m 7.57s",
+      "maximum_formatted": "0m 15.00s",
+      "total_formatted": "5807m 58.61s"
+    }
+  },
+  "languages": {
+    "persian-dari": {
+      "missing_folder": false,
+      "readable_files": 11342,
+      "stats": {
+        "readable_files": 11342,
+        "average_seconds": 13.6956,
+        "minimum_seconds": 7.6917,
+        "maximum_seconds": 15.0001,
+        "total_seconds": 155335.7465,
+        "total_hours": 43.1488,
+        "average_formatted": "0m 13.70s",
+        "minimum_formatted": "0m 7.69s",
+        "maximum_formatted": "0m 15.00s",
+        "total_formatted": "2588m 55.75s"
+      }
+    },
+    "persian-farsi": {
+      "missing_folder": false,
+      "readable_files": 10017,
+      "stats": {
+        "readable_files": 10017,
+        "average_seconds": 13.3999,
+        "minimum_seconds": 7.5696,
+        "maximum_seconds": 15.0001,
+        "total_seconds": 134226.5752,
+        "total_hours": 37.2852,
+        "average_formatted": "0m 13.40s",
+        "minimum_formatted": "0m 7.57s",
+        "maximum_formatted": "0m 15.00s",
+        "total_formatted": "2237m 6.58s"
+      }
+    },
+    "persian-herati": {
+      "missing_folder": false,
+      "readable_files": 3549,
+      "stats": {
+        "readable_files": 3549,
+        "average_seconds": 13.6062,
+        "minimum_seconds": 8.002,
+        "maximum_seconds": 15.0001,
+        "total_seconds": 48288.3233,
+        "total_hours": 13.4134,
+        "average_formatted": "0m 13.61s",
+        "minimum_formatted": "0m 8.00s",
+        "maximum_formatted": "0m 15.00s",
+        "total_formatted": "804m 48.32s"
+      }
+    },
+    "persian-hazaragi": {
+      "missing_folder": false,
+      "readable_files": 774,
+      "stats": {
+        "readable_files": 774,
+        "average_seconds": 13.7312,
+        "minimum_seconds": 8.179,
+        "maximum_seconds": 15.0,
+        "total_seconds": 10627.9676,
+        "total_hours": 2.9522,
+        "average_formatted": "0m 13.73s",
+        "minimum_formatted": "0m 8.18s",
+        "maximum_formatted": "0m 15.00s",
+        "total_formatted": "177m 7.97s"
+      }
+    }
+  }
+}
